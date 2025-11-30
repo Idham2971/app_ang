@@ -1,0 +1,21 @@
+<div style="border: 1px solid blue; padding: 20px; margin-top: 70px;">
+  
+  <h2>Demonstrasi Angular Signals</h2>
+  
+  <hr>
+
+  <h3>Nilai Dasar: {{ count() }}</h3>
+  <p>Sinyal dasar yang nilainya kita ubah.</p>
+  
+  <hr>
+
+  <h3>Nilai Terhitung (Computed): {{ countDouble() }}</h3>
+  <p>Nilai ini otomatis berubah menjadi 2x lipat nilai dasar.</p>
+  
+  <hr>
+
+  <button (click)="tambah()">Tambah Nilai (+1)</button>
+  <button (click)="reset()" style="margin-left: 10px;">Reset</button>
+  <button (click)="kurang()" style="margin-left: 10px;">Kurangi Nilai (-1)</button>
+
+</div>

@@ -1,1 +1,16 @@
 /* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+
+@import "flowbite/src/themes/default";
+
+@plugin "flowbite/plugin";
+
+@source "C:/Undiknas/Devops/app_ang/devops-angular/src/styles.scss/node_modules/flowbite";
+
+main {
+    margin: 5px;
+}
+
+body {
+    display: flex;
+}
